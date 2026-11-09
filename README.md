@@ -4,10 +4,10 @@
 
 ### Recent Projects
 - [crystal-cove](https://github.com/dakotahp/crystal-cove) - Cloud Obsidian Vault with native Sync, MCP tools, and sign-in. (Works locally, too)
-- [dakotahpena.dev](https://github.com/dakotahp/dakotahpena.dev) - My personal website.
+- [dotfiles](https://github.com/dakotahp/dotfiles) - My dotfiles
+- [libtextinputflow](https://github.com/dakotahp/libtextinputflow) - One settings file for the keys that edit text, shared across Linux apps. Proof of concept for Qt and GTK 4.
 - [agentic-insomnia](https://github.com/dakotahp/agentic-insomnia) - Prevents your computer from sleeping while Claude Code, Codex, or OpenCode are operating.
-- [hype](https://github.com/dakotahp/hype) - Simple Markdown presentations with a visual slide editor
-- [omawrite](https://github.com/dakotahp/omawrite) - The essence of writing
+- [dakotahpena.dev](https://github.com/dakotahp/dakotahpena.dev) - My personal website.
 
 ### Recent 🌟
 
