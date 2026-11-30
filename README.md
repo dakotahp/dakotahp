@@ -3,10 +3,10 @@
 
 
 ### Recent Projects
+- [crystal-cove](https://github.com/dakotahp/crystal-cove) - Cloud Obsidian Vault with native Sync, MCP tools, and sign-in. (Works locally, too)
 - [omasnap](https://github.com/dakotahp/omasnap) - Native Wayland screenshot and annotation editor for Omarchy and Hyprland
 - [hype](https://github.com/dakotahp/hype) - Simple Markdown presentations with a visual slide editor
 - [libtextinputflow](https://github.com/dakotahp/libtextinputflow) - One settings file for the keys that edit text, shared across Linux apps. Proof of concept for Qt and GTK 4.
-- [crystal-cove](https://github.com/dakotahp/crystal-cove) - Cloud Obsidian Vault with native Sync, MCP tools, and sign-in. (Works locally, too)
 - [omawrite](https://github.com/dakotahp/omawrite) - The essence of writing
 
 ### Recent 🌟
