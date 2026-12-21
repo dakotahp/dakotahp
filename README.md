@@ -3,11 +3,11 @@
 
 
 ### Recent Projects
-- [crystal-cove](https://github.com/dakotahp/crystal-cove) - Cloud Obsidian Vault with native Sync, MCP tools, and sign-in. (Works locally, too)
 - [dotfiles](https://github.com/dakotahp/dotfiles) - My dotfiles
 - [linkding-cleaner](https://github.com/dakotahp/linkding-cleaner) - Simple command-line app to remove any dead links from your Linkding instance.
+- [hype](https://github.com/dakotahp/hype) - Simple Markdown presentations with a visual slide editor
+- [crystal-cove](https://github.com/dakotahp/crystal-cove) - Cloud Obsidian Vault with native Sync, MCP tools, and sign-in. (Works locally, too)
 - [agentic-insomnia](https://github.com/dakotahp/agentic-insomnia) - Prevents your computer from sleeping while Claude Code, Codex, or OpenCode are operating.
-- [dakotahpena.dev](https://github.com/dakotahp/dakotahpena.dev) - My personal website.
 
 ### Recent 🌟
 
